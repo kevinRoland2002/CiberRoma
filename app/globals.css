@@ -884,6 +884,73 @@ img {
   font-weight: 600;
 }
 
+.contact-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 1.4rem;
+}
+
+.contact-chip {
+  background: var(--amarillo);
+  color: var(--tinta);
+  border: var(--borde);
+  border-radius: 999px;
+  box-shadow: var(--sombra-sm);
+  font-family: var(--font-display), sans-serif;
+  font-weight: 800;
+  padding: 0.55rem 1.15rem;
+  text-decoration: none;
+  transition: transform 0.15s ease;
+}
+
+.contact-chip:hover {
+  transform: translate(-2px, -2px) rotate(-0.5deg);
+}
+
+.service-doble { grid-column: span 2; }
+.service-completo { grid-column: 1 / -1; }
+
+.price-note {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 500;
+  opacity: 0.75;
+}
+
+.table-wrap {
+  margin-top: 1.2rem;
+  overflow-x: auto;
+  border: 2px solid var(--tinta);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--tinta);
+  font-weight: 600;
+  min-width: 480px;
+}
+
+.price-table th,
+.price-table td {
+  padding: 0.55rem 0.9rem;
+  text-align: left;
+}
+
+.price-table thead th {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 800;
+  background: var(--azul);
+  color: var(--blanco);
+}
+
+.price-table tbody tr:nth-child(even) {
+  background: rgba(0, 0, 0, 0.05);
+}
+
 .services-note {
   margin-top: 2rem;
   display: flex;
@@ -1180,6 +1247,7 @@ a.page-btn-activa:hover {
 
   .product-grid { grid-template-columns: repeat(2, 1fr); gap: 0.85rem; }
   .services-grid { grid-template-columns: 1fr; }
+  .service-doble, .service-completo { grid-column: auto; }
 
   .hero-actions .btn { flex: 1; }
   .sticker-logo { width: 104px; height: 104px; left: -4px; bottom: -20px; }

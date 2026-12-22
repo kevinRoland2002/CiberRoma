@@ -23,8 +23,9 @@ export default function Footer() {
         </nav>
       </div>
       <p className="footer-note">
-        Precios del catálogo en pesos mexicanos (MXN). La disponibilidad puede
-        variar en tienda.
+        Ciber: <a href="tel:+5219623500334">+52 1 962 350 0334</a> ·
+        Papelería: <a href="tel:+529624587084">+52 962 458 7084</a>. Precios
+        en pesos mexicanos (MXN). La disponibilidad puede variar en tienda.
       </p>
     </footer>
   );
