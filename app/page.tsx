@@ -10,7 +10,6 @@ const CINTA = [
   "Cuadernos",
   "Plumas y lápices",
   "Copias e impresiones",
-  "Internet",
   "Mochilas",
   "Colores",
   "Papelería",
@@ -125,9 +124,8 @@ export default async function Inicio() {
             <span className="world-emoji" aria-hidden="true">🖨️</span>
             <h3>Ciber y servicios</h3>
             <p>
-              Copias, impresiones, escaneos, internet y ayuda con tus trámites
-              y documentos. Estamos preparando la lista de precios para que la
-              consultes aquí mismo.
+              Copias, impresiones, escaneos y ayuda con tus trámites
+              y documentos. Consulta la lista completa de precios aquí mismo.
             </p>
             <Link href="/servicios" className="world-link">
               Ver servicios →
