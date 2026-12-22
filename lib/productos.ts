@@ -48,7 +48,7 @@ export async function productosDestacados(limite = 8): Promise<Producto[]> {
     const filas = await sql.query(
       `SELECT ${COLUMNAS} FROM catalogo_publico
        WHERE imagen_principal IS NOT NULL AND precio_unidad IS NOT NULL
-       ORDER BY hashtext(id::text)
+       ORDER BY random()
        LIMIT $1`,
       [limite],
     );

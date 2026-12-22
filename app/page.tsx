@@ -3,7 +3,8 @@ import Link from "next/link";
 import ProductCard from "@/components/ProductCard";
 import { productosDestacados } from "@/lib/productos";
 
-export const revalidate = 600;
+// Dinámica: las 8 recomendaciones salen al azar en cada visita/refresco.
+export const dynamic = "force-dynamic";
 
 const CINTA = [
   "Cuadernos",
