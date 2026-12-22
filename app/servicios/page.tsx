@@ -103,7 +103,7 @@ const SERVICIOS: Servicio[] = [
       { concepto: "Constancia de vigencia de derechos", precio: "$40", nota: "Requiere CURP y NSS" },
       { concepto: "Cita SAT", precio: "$30", nota: "Requiere CURP, teléfono y correo" },
       { concepto: "Cita FONACOT", precio: "$30", nota: "Requiere número de cliente o folio de pre-registro y datos personales (fecha de nacimiento, correo, teléfono)" },
-      { concepto: "Pre-registro en FONACOT", precio: "Pregunta en tienda", nota: "Requiere CURP, NSS, RFC, nombre y datos personales como dirección" },
+      { concepto: "Pre-registro en FONACOT", precio: "$50", nota: "Requiere CURP, NSS, RFC, nombre y datos personales como dirección" },
     ],
   },
   {
@@ -112,8 +112,8 @@ const SERVICIOS: Servicio[] = [
     descripcion: "Precio del papel solo; la impresión se cobra aparte.",
     color: "blanco",
     precios: [
-      { concepto: "Adhesivo", precio: "$5" },
-      { concepto: "Adhesivo fotográfico", precio: "$20" },
+      { concepto: "Adhesivo", precio: "$10" },
+      { concepto: "Adhesivo fotográfico", precio: "$10" },
       { concepto: "Fotográfico", precio: "$20" },
       { concepto: "Opalina delgada", precio: "$2" },
       { concepto: "Opalina gruesa", precio: "$3" },
