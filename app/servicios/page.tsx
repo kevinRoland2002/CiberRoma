@@ -231,11 +231,11 @@ export default function Servicios() {
         <div className="services-note">
           <Image src="https://cdn.jsdelivr.net/gh/kevinRoland2002/CiberRoma@main/Assets/logo.png" alt="Logo de Papelería y Ciber Roma" width={120} height={120} />
           <div>
-            <h2>¿Necesitas algo más?</h2>
+            <h2>¿No encontraste lo que buscas?</h2>
             <p>
-              Mándanos tu archivo por WhatsApp al +52 1 962 350 0334 y lo
-              tenemos listo para recoger. Y si buscas útiles o material de
-              oficina, el catálogo tiene precios por pieza, paquete y mayoreo.
+              Entonces revisa nuestro catálogo completo, con precios por
+              pieza, paquete y mayoreo. Y si prefieres preguntar directo,
+              llámanos a la papelería al +52 962 458 7084.
             </p>
           </div>
           <Link href="/catalogo" className="btn btn-rojo">
