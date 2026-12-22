@@ -112,9 +112,9 @@ const SERVICIOS: Servicio[] = [
     descripcion: "Precio del papel solo; la impresión se cobra aparte.",
     color: "blanco",
     precios: [
-      { concepto: "Adhesivo", precio: "$10" },
+      { concepto: "Adhesivo", precio: "$5" },
       { concepto: "Adhesivo fotográfico", precio: "$10" },
-      { concepto: "Fotográfico", precio: "$20" },
+      { concepto: "Fotográfico", precio: "$10" },
       { concepto: "Opalina delgada", precio: "$2" },
       { concepto: "Opalina gruesa", precio: "$3" },
       { concepto: "Opalina gruesa mate", precio: "$3" },
