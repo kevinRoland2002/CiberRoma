@@ -12,7 +12,7 @@ export default function Footer() {
               Papelería y Ciber <strong>“ROMA”</strong>
             </p>
             <p className="footer-tag">
-              Todo para la escuela, la oficina y tu conexión, en un solo lugar.
+              Todo para la escuela, la oficina y tus trámites, en un solo lugar.
             </p>
           </div>
         </div>

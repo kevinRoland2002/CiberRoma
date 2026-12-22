@@ -35,13 +35,13 @@ export default async function Inicio() {
             </p>
             <h1 className="hero-title">
               Todo para la escuela,
-              <span className="hero-title-azul"> la oficina</span> y tu
-              <span className="hero-title-rojo"> conexión</span>.
+              <span className="hero-title-azul"> la oficina</span> y tus
+              <span className="hero-title-rojo"> trámites</span>.
             </h1>
             <p className="hero-sub">
               Miles de productos de papelería con precio por pieza, paquete y
               mayoreo, más los servicios de ciber que necesitas para imprimir,
-              escanear y conectarte.
+              escanear y hacer tus trámites.
             </p>
             <div className="hero-actions">
               <Link href="/catalogo" className="btn btn-rojo">
