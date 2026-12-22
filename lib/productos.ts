@@ -24,9 +24,14 @@ function getSql() {
   return neon(url);
 }
 
-/** URL pública (CDN) de una imagen que vive en el repo de GitHub. */
+/**
+ * URL pública de una imagen: si ya es una URL absoluta (Vercel Blob, subida
+ * desde el panel) se devuelve tal cual; si es una ruta del repo de GitHub
+ * se sirve vía CDN de jsDelivr.
+ */
 export function imagenUrl(ruta: string | null): string | null {
   if (!ruta) return null;
+  if (ruta.startsWith("https://")) return ruta;
   const codificada = ruta.split("/").map(encodeURIComponent).join("/");
   return `https://cdn.jsdelivr.net/gh/kevinRoland2002/CiberRoma@main/${codificada}`;
 }
