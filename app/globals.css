@@ -28,10 +28,14 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
   margin: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
   font-family: var(--font-body), system-ui, sans-serif;
   color: var(--tinta);
   background:
@@ -108,6 +112,7 @@ img {
 /* ---------- Header / tabs ---------- */
 
 .site-header {
+  width: 100%;
   position: sticky;
   top: 0;
   z-index: 50;
@@ -209,6 +214,7 @@ img {
 /* ---------- Hero (Inicio) ---------- */
 
 .hero {
+  width: 100%;
   position: relative;
   overflow: hidden;
   background:
@@ -280,7 +286,13 @@ img {
   font-weight: 800;
 }
 
-.hero-title-azul { color: var(--azul); }
+.hero-title-azul {
+  color: var(--azul);
+  /* Contorno crema: la palabra azul nunca se pierde si un blob azul
+     decorativo queda detrás en pantallas angostas. */
+  text-shadow: 0.035em 0.035em 0 var(--crema), -0.035em 0.035em 0 var(--crema),
+    0.035em -0.035em 0 var(--crema), -0.035em -0.035em 0 var(--crema);
+}
 .hero-title-rojo {
   color: var(--rojo);
   text-decoration: underline wavy var(--azul) 4px;
@@ -382,6 +394,7 @@ img {
 /* ---------- Marquesina ---------- */
 
 .marquee {
+  width: 100%;
   overflow: hidden;
   background: var(--azul);
   color: var(--blanco);
@@ -714,6 +727,7 @@ img {
 /* ---------- Encabezado de página interna ---------- */
 
 .page-hero {
+  width: 100%;
   position: relative;
   overflow: hidden;
   border-bottom: var(--borde);
@@ -1145,6 +1159,7 @@ a.page-btn-activa:hover {
 /* ---------- Footer ---------- */
 
 .site-footer {
+  width: 100%;
   background: var(--tinta);
   color: var(--crema);
   border-top: var(--borde);
@@ -1251,11 +1266,52 @@ a.page-btn-activa:hover {
 
   .hero-actions .btn { flex: 1; }
   .sticker-logo { width: 104px; height: 104px; left: -4px; bottom: -20px; }
+  .sticker-texto { right: 2px; }
   .page-hero-icon { opacity: 0.35; }
 
-  .catalog-tools { flex-direction: column; align-items: stretch; }
+  /* En una columna el blob azul caía detrás del título y se comía la
+     palabra azul: se encoge y se va a la esquina, fuera del texto. */
+  .hero-blob-a {
+    width: 230px;
+    height: 230px;
+    right: -150px;
+    top: -150px;
+    opacity: 0.75;
+  }
+  .hero-blob-b {
+    width: 150px;
+    height: 150px;
+    left: -95px;
+    bottom: 24px;
+    opacity: 0.75;
+  }
+  .hero-kicker { max-width: 100%; }
+
+  /* Buscador compacto: búsqueda a todo el ancho y marca + botón en una
+     segunda fila, en vez de cuatro bloques apilados muy altos. */
+  .catalog-tools {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: 0.65rem;
+    padding: 0.85rem;
+  }
+  .tool-search { grid-column: 1 / -1; }
+  .tool-field { min-width: 0; }
+  .tool-field input,
+  .tool-field select {
+    width: 100%;
+    min-width: 0;
+    min-height: 48px;
+    padding: 0.62rem 0.85rem;
+  }
   .tool-field select { max-width: none; }
-  .tool-submit, .tool-clear { width: 100%; }
+  .tool-submit { min-height: 48px; padding-inline: 1.15rem; }
+  .tool-clear { grid-column: 1 / -1; width: 100%; min-height: 48px; }
+
+  .contact-chip { max-width: 100%; overflow-wrap: anywhere; }
+  .service-prices li > span { min-width: 0; overflow-wrap: anywhere; }
+  .service-prices li > strong { white-space: nowrap; }
 
   .price-main { font-size: 1.22rem; }
   .product-name { font-size: 0.9rem; }
