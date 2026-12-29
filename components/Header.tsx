@@ -3,49 +3,57 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { Phone } from "lucide-react";
 
 const TABS = [
-  { href: "/", etiqueta: "Inicio" },
-  { href: "/servicios", etiqueta: "Servicios" },
-  { href: "/catalogo", etiqueta: "Catálogo" },
+  { href: "/", label: "Inicio" },
+  { href: "/servicios", label: "Servicios" },
+  { href: "/catalogo", label: "Catálogo" },
 ];
 
 export default function Header() {
   const pathname = usePathname();
-
   return (
     <header className="site-header">
-      <div className="header-inner">
+      <div className="header-row">
         <Link href="/" className="brand" aria-label="Papelería y Ciber Roma, inicio">
-          <span className="brand-icon">
-            <Image src="https://cdn.jsdelivr.net/gh/kevinRoland2002/CiberRoma@main/Assets/icon.png" alt="" width={64} height={64} priority />
-          </span>
+          <Image
+            src="https://cdn.jsdelivr.net/gh/kevinRoland2002/CiberRoma@main/Assets/icon.png"
+            alt=""
+            width={44}
+            height={44}
+            priority
+          />
           <span className="brand-text">
-            Papelería y Ciber
-            <strong>“ROMA”</strong>
+            <strong>Papelería y Ciber “ROMA”</strong>
+            <small>Versión 2 · en prueba</small>
           </span>
-          <span className="v2-badge">Versión 2</span>
         </Link>
-
-        <nav className="tabs" aria-label="Secciones del sitio">
-          {TABS.map((tab) => {
-            const activa =
-              tab.href === "/"
-                ? pathname === "/"
-                : pathname.startsWith(tab.href);
-            return (
-              <Link
-                key={tab.href}
-                href={tab.href}
-                className={`tab${activa ? " tab-activa" : ""}`}
-                aria-current={activa ? "page" : undefined}
-              >
-                {tab.etiqueta}
-              </Link>
-            );
-          })}
-        </nav>
+        <a
+          className="header-call"
+          href="tel:+529624587084"
+          aria-label="Llamar a la papelería al +52 962 458 7084"
+        >
+          <Phone size={20} aria-hidden="true" />
+          <span>Llamar</span>
+        </a>
       </div>
+      <nav className="tabs" aria-label="Secciones principales">
+        {TABS.map((t) => {
+          const activa =
+            t.href === "/" ? pathname === "/" : pathname.startsWith(t.href);
+          return (
+            <Link
+              key={t.href}
+              href={t.href}
+              className={`tab${activa ? " tab-activa" : ""}`}
+              aria-current={activa ? "page" : undefined}
+            >
+              {t.label}
+            </Link>
+          );
+        })}
+      </nav>
     </header>
   );
 }

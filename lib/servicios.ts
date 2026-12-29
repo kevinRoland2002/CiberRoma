@@ -1,6 +1,7 @@
 // Precios reales publicados por Kevin el 2026-12-22; no inventar ni cambiar sin su OK.
 export type Precio = { concepto: string; precio: string; nota?: string };
 export type Servicio = {
+  id: string;
   emoji: string;
   nombre: string;
   descripcion?: string;
@@ -12,6 +13,7 @@ export type Servicio = {
 export const SERVICIOS: Servicio[] = [
   {
     emoji: "📄",
+    id: "copias",
     nombre: "Copias",
     color: "azul",
     precios: [
@@ -23,6 +25,7 @@ export const SERVICIOS: Servicio[] = [
   },
   {
     emoji: "🖨️",
+    id: "impresion-bn",
     nombre: "Impresión en blanco y negro",
     descripcion: "Desde tu WhatsApp, USB o Bluetooth, o usando una de nuestras máquinas.",
     color: "amarillo",
@@ -36,6 +39,7 @@ export const SERVICIOS: Servicio[] = [
   },
   {
     emoji: "🔍",
+    id: "ampliacion",
     nombre: "Ampliación y reducción",
     color: "rojo",
     precios: [
@@ -46,6 +50,7 @@ export const SERVICIOS: Servicio[] = [
   },
   {
     emoji: "🎨",
+    id: "color",
     nombre: "Impresión y copias a color",
     color: "blanco",
     precios: [
@@ -58,6 +63,7 @@ export const SERVICIOS: Servicio[] = [
   },
   {
     emoji: "📐",
+    id: "gran-formato",
     nombre: "Gran formato / planos",
     descripcion: "60 × 90 cm.",
     color: "azul",
@@ -68,6 +74,7 @@ export const SERVICIOS: Servicio[] = [
   },
   {
     emoji: "💻",
+    id: "escaner-pc",
     nombre: "Escáner y uso de PC",
     color: "amarillo",
     precios: [
@@ -77,6 +84,7 @@ export const SERVICIOS: Servicio[] = [
   },
   {
     emoji: "🧾",
+    id: "tramites",
     nombre: "Trámites y documentos",
     descripcion: "Te ayudamos con tus trámites en línea. Revisa qué necesitas traer en cada caso.",
     color: "rojo",
@@ -99,6 +107,7 @@ export const SERVICIOS: Servicio[] = [
   },
   {
     emoji: "🗂️",
+    id: "papeles",
     nombre: "Tipos de papel",
     descripcion: "Precio del papel solo; la impresión se cobra aparte.",
     color: "blanco",
