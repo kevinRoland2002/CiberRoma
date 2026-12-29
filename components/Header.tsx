@@ -24,6 +24,7 @@ export default function Header() {
             Papelería y Ciber
             <strong>“ROMA”</strong>
           </span>
+          <span className="v2-badge">Versión 2</span>
         </Link>
 
         <nav className="tabs" aria-label="Secciones del sitio">

@@ -154,10 +154,10 @@ export default function Servicios() {
           </p>
           <div className="contact-chips">
             <a className="contact-chip" href="https://wa.me/5219623500334" target="_blank" rel="noreferrer">
-              💬 Ciber · +52 1 962 350 0334
+              Ciber · +52 1 962 350 0334
             </a>
             <a className="contact-chip" href="tel:+529624587084">
-              ☎️ Papelería · +52 962 458 7084
+              Papelería · +52 962 458 7084
             </a>
           </div>
         </div>
@@ -173,13 +173,13 @@ export default function Servicios() {
 
       <section className="section">
         <div className="services-grid">
-          {SERVICIOS.map((s) => (
+          {SERVICIOS.map((s, i) => (
             <article
               key={s.nombre}
               className={`service-card service-${s.color}${s.ancho === "doble" ? " service-doble" : ""}`}
             >
-              <span className="service-emoji" aria-hidden="true">
-                {s.emoji}
+              <span className="service-num" aria-hidden="true">
+                {["I","II","III","IV","V","VI","VII","VIII"][i]}
               </span>
               <h2>{s.nombre}</h2>
               {s.descripcion && <p>{s.descripcion}</p>}
@@ -198,9 +198,7 @@ export default function Servicios() {
           ))}
 
           <article className="service-card service-amarillo service-completo">
-            <span className="service-emoji" aria-hidden="true">
-              📚
-            </span>
+<span className="service-num" aria-hidden="true">IX</span>
             <h2>Engargolados</h2>
             <p>Precio según el tamaño del arillo y la capacidad de hojas de tu trabajo.</p>
             <div className="table-wrap">

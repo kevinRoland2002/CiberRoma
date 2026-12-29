@@ -108,7 +108,7 @@ export default async function Inicio() {
 
         <div className="worlds">
           <article className="world-card world-azul">
-            <span className="world-emoji" aria-hidden="true">✏️</span>
+            <span className="world-num" aria-hidden="true">I</span>
             <h3>Papelería completa</h3>
             <p>
               Cuadernos, plumas, colores, mochilas, material de oficina y todo
@@ -121,7 +121,7 @@ export default async function Inicio() {
           </article>
 
           <article className="world-card world-amarillo">
-            <span className="world-emoji" aria-hidden="true">🖨️</span>
+            <span className="world-num" aria-hidden="true">II</span>
             <h3>Ciber y servicios</h3>
             <p>
               Copias, impresiones, escaneos y ayuda con tus trámites
